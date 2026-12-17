@@ -1,0 +1,1 @@
+{"description":"The Arena — a friendly builder/hacker competition board: leaderboard, legal challenges, toolkit, rules.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"the-arena","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}

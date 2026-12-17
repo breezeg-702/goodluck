@@ -1,0 +1,103 @@
+{
+  "challenges": [
+    {
+      "key": "lab-1-recon",
+      "title": "Level 1 · Recon",
+      "category": "Break-In Lab",
+      "difficulty": "Easy",
+      "points": 100,
+      "requiresFlag": true,
+      "where": "Break-In Lab — the fake FrostByte Logistics site",
+      "briefing": "FrostByte Logistics looks clean from the outside — but somebody in IT forgot to delete something.\n\nCheck the page source. Poke the address bar. Read what the site says about itself when it thinks nobody's looking. Find the hidden flag and bring it back here.",
+      "custom": false
+    },
+    {
+      "key": "lab-2-weak-login",
+      "title": "Level 2 · Weak Login",
+      "category": "Break-In Lab",
+      "difficulty": "Easy",
+      "points": 150,
+      "requiresFlag": true,
+      "where": "Break-In Lab — Level 2",
+      "briefing": "The front door is locked, but the lock is lazy.\n\nSomebody at FrostByte picked credentials a stranger could guess. Think like the laziest employee alive, use what your recon turned up, and walk in. Hints still count — they just cost bragging rights.",
+      "custom": false
+    },
+    {
+      "key": "lab-3-wrong-pocket",
+      "title": "Level 3 · Wrong Pocket",
+      "category": "Break-In Lab",
+      "difficulty": "Medium",
+      "points": 200,
+      "requiresFlag": true,
+      "where": "Break-In Lab — Level 3",
+      "briefing": "You're logged in as one person. The system never checks whether the record you're asking for is actually yours.\n\nThis is an IDOR — an insecure direct object reference. Find the ID, change it, and reach into a pocket you were never supposed to touch. Fake company, fake people, real skill: this exact bug pays out in bug bounties every week.",
+      "custom": false
+    },
+    {
+      "key": "lab-4-echo-chamber",
+      "title": "Level 4 · Echo Chamber",
+      "category": "Break-In Lab",
+      "difficulty": "Hard",
+      "points": 250,
+      "requiresFlag": true,
+      "where": "Break-In Lab — Level 4",
+      "briefing": "One input field at FrostByte trusts you way too much.\n\nInjection-style puzzle: stop typing what the form expects and start typing what the system will obey. Make it talk back, pull the last flag out of it, and you've cleared the whole lab.",
+      "custom": false
+    },
+    {
+      "key": "lab-5-rat-in-the-phone",
+      "title": "Level 5 · Rat in the Phone",
+      "category": "Break-In Lab",
+      "difficulty": "Medium",
+      "points": 300,
+      "requiresFlag": true,
+      "where": "Break-In Lab — Level 5",
+      "briefing": "Maya's phone is hot, her battery is dying, and something used 2.1 GB at 3 AM while the camera dot flickered.\n\nThis one ain't about breaking in — it's about catching what already got in. Dig through her apps, battery and data, recent installs, and permissions. Legit apps hold one scary permission each. The RAT holds the whole combo.\n\nName it, then clean it in the safe order: airplane mode first, revoke device admin, revoke accessibility, uninstall. Flag drops when the phone is clean.\n\nGuardian rules: fake phone, fake person, real skill. This is how you protect your people's phones for real.",
+      "custom": false
+    },
+    {
+      "key": "crack-your-own-hash",
+      "title": "Crack Your Own Hash",
+      "category": "Passwords",
+      "difficulty": "Medium",
+      "points": 150,
+      "requiresFlag": false,
+      "where": "John the Ripper iPhone",
+      "briefing": "Your own password. Your own hash. Nobody else's anything.\n\n1. Invent a throwaway weak password — never one you actually use.\n2. Hash it and crack-test it. Watch how fast it falls.\n3. Build a strong passphrase and run it again. Watch it hold.\n\nDrop your crack time in the group. Never post the password itself.",
+      "custom": false
+    },
+    {
+      "key": "osint-hunt",
+      "title": "OSINT Hunt · Public Target",
+      "category": "OSINT",
+      "difficulty": "Medium",
+      "points": 200,
+      "requiresFlag": false,
+      "where": "DeepTrace + public sources",
+      "briefing": "Target: a fictional character, a public landmark, or a demo target the owner drops in the group. Never a private person.\n\nUsing only public sources, dig up 5 verifiable facts — and show your source for every single one. No source, no fact. The skill is the paper trail, not the guess.",
+      "custom": false
+    },
+    {
+      "key": "spot-the-phish",
+      "title": "Spot the Phish",
+      "category": "Social Engineering",
+      "difficulty": "Easy",
+      "points": 100,
+      "requiresFlag": false,
+      "where": "Right here — play it below",
+      "briefing": "Five messages. Some are bait, some are legit.\n\nCall each one right here in the Arena. Score at least 4 out of 5 to clear it — and read the tells after every round, because the real ones hitting your phone use the exact same tricks.",
+      "custom": false
+    },
+    {
+      "key": "lock-down-your-house",
+      "title": "Lock Down Your Own House",
+      "category": "Smart Home",
+      "difficulty": "Medium",
+      "points": 200,
+      "requiresFlag": false,
+      "where": "Your own house",
+      "briefing": "Somebody in this group already proved what an open smart home looks like. This one's the rematch — on your own house.\n\n- Every default device password changed\n- Two-factor on for the hub, cameras and locks\n- Firmware updated on router and devices\n- Remote access you don't use switched off\n- Smart devices on a guest / IoT network if your router allows it\n- You can name every device on your Wi-Fi\n\nPost the finished checklist in the group — checkmarks only, never passwords.",
+      "custom": false
+    }
+  ]
+}

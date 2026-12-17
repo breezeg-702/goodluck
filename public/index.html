@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Arena</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🏟️ THE ARENA</h1><p id="season"></p></header>
+<main>
+  <section class="card champion"><h2>👑 Defending Champion</h2>
+    <p id="championName" class="big">Crown is open</p><p id="championNote" class="dim"></p>
+    <details><summary>Crown / update champion</summary>
+      <input id="champInput" placeholder="Champion name or handle">
+      <input id="champNoteInput" placeholder="Note (e.g. smart home takeover)">
+      <button onclick="crown()">Save champion</button></details>
+  </section>
+  <section class="card"><h2>🏆 Leaderboard</h2><div id="board"></div>
+    <div class="row"><input id="memberInput" placeholder="Your name or handle">
+    <button onclick="addMember()">Enter the Arena</button></div>
+  </section>
+  <section class="card"><h2>⚔️ Challenge Board</h2><div id="challenges"></div>
+    <details><summary>Drop a new challenge</summary>
+      <input id="ncTitle" placeholder="Title"><input id="ncCategory" placeholder="Category">
+      <input id="ncWhere" placeholder="Where (legal target only)">
+      <div class="row"><select id="ncDiff"><option>Easy</option><option selected>Medium</option><option>Hard</option></select>
+      <input id="ncPoints" type="number" value="100" min="10" max="1000">
+      <label><input type="checkbox" id="ncFlag"> Needs FLAG{...}</label></div>
+      <textarea id="ncBrief" placeholder="Briefing — legal targets only, permission first"></textarea>
+      <button onclick="addChallenge()">Add challenge</button></details>
+  </section>
+  <section class="card"><h2>🎣 Spot the Phish</h2><div id="phish"></div></section>
+  <section class="card"><h2>🧰 Toolkit</h2><div class="grid">
+    <div class="tool"><b>DeepTrace</b><p>OSINT / investigation board — public sources only.</p></div>
+    <div class="tool"><b>Break-In Lab</b><p>Fictional FrostByte Logistics + Rat in the Phone. 5 flags, built to be broken — and cleaned.</p></div>
+    <div class="tool"><b>John the Ripper iPhone</b><p>Crack-test your own passwords and hashes only.</p></div>
+    <div class="tool"><b>Malware Scanner</b><p>Send a file or package to the owner to scan before you open it.</p></div>
+    <div class="tool"><b>Kali Setup Checklist</b><p>iSH Shell first, then UTM SE. Honest speed limits up front.</p></div>
+  </div></section>
+  <section class="card rules"><h2>📜 House Rules</h2><ul>
+    <li><b>Legal targets only.</b> Labs, fictional targets, your own stuff, or systems you have explicit permission to test.</li>
+    <li><b>Permission first.</b> No attacking real people, accounts, homes, or businesses without the owner's clear go-ahead.</li>
+    <li>Never post passwords, private data, or flags in the group — checkmarks and crack times only.</li>
+    <li>What happens in the lab stays in the lab.</li>
+  </ul></section>
+  <section class="card"><h2>📣 Recent Activity</h2><div id="activity"></div>
+    <button class="danger" onclick="resetSeason()">Reset season</button></section>
+</main>
+<script src="app.js"></script>
+</body></html>
